@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancer Awareness & Support | HopeConnect</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">HopeConnect</a>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#quotes">Inspiration</a></li>
+                <li><a href="#contact">Get Involved</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Together We Are<br>Stronger Than Cancer</h1>
+            <p style="color: #e2e8f0; font-size: 1.2rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Join a community dedicated to awareness, support, and hope. 
+                Your journey is not walked alone.
+            </p>
+            <button onclick="document.getElementById('contact').scrollIntoView();">
+                Join the Fight
+            </button>
+        </div>
+    </section>
+
+    <section id="quotes" class="quote-section">
+        <div id="quote-box">
+            <p id="quote-text">"Fetching a dose of hope for you..."</p>
+            <br>
+            <p id="quote-author" style="font-size: 0.9rem; color: var(--primary); font-weight: 600;">- Please wait</p>
+            
+            <button id="new-quote-btn" style="
+                margin-top: 2rem; 
+                padding: 10px 24px; 
+                background: white; 
+                border: 2px solid var(--primary); 
+                color: var(--primary); 
+                border-radius: 99px; 
+                font-weight: 600; 
+                cursor: pointer;
+                transition: all 0.3s ease;">
+                New Quote
+            </button>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <h2 style="font-size: 2.5rem; color: var(--text-main); margin-bottom: 1rem;">Get in Touch</h2>
+            <p style="color: var(--text-muted);">Whether you want to volunteer or need support, we are here.</p>
+        </div>
+
+        <form id="contact-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Ex: Akhil Raj" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="name@example.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" placeholder="How can we help you today?" required></textarea>
+            </div>
+            
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer style="text-align: center; padding: 2rem; background: var(--bg-surface); border-top: 1px solid var(--border-light); color: var(--text-muted);">
+        <p>&copy; 2025 HopeConnect. Built with ❤️ by Akhil.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+    <script>
+        const qBtn = document.getElementById('new-quote-btn');
+        qBtn.addEventListener('mouseover', () => {
+            qBtn.style.background = 'var(--primary)';
+            qBtn.style.color = 'white';
+        });
+        qBtn.addEventListener('mouseout', () => {
+            qBtn.style.background = 'white';
+            qBtn.style.color = 'var(--primary)';
+        });
+    </script>
+</body>
+</html>
