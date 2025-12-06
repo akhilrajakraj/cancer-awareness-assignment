@@ -16,7 +16,7 @@ Copy the code block below and paste it into your `README.md` file.
 The goal was to create a semantic, accessible, and visually engaging landing page that includes a contact mechanism and dynamic content fetching.
 
 ### 🚀 Live Demo
-**[View Live Project Here](https://YOUR-NETLIFY-LINK-HERE.app)**
+**[View Live Project Here]( https://akhilrajakraj.github.io/cancer-awareness-assignment/)**
 
 ---
 
@@ -84,7 +84,7 @@ Instead of using `alert()`, I built a custom notification system in vanilla Java
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/cancer-awareness-assignment.git](https://github.com/your-username/cancer-awareness-assignment.git)
+    git clone [https://github.com/your-username/cancer-awareness-assignment.git](https://github.com/akhilrakaraj/cancer-awareness-assignment.git)
     ```
 2.  **Navigate to the project folder:**
     ```bash
